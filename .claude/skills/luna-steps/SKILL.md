@@ -71,6 +71,16 @@ fitting a glass top, placing the piece and dressing it.
   guest places the last item or sits, while the camera glides smoothly
   (luna-plan 2c/2d). It may be the only clip with a moving camera.
 - Choose the count that the steps need: 4, 5 or 6. Not more.
+- **The 028 pattern** (growth rules R11–R15): fill in the luna-plan
+  section 3 table.
+  - Clip 1 is a step whose result a stranger can't guess.
+  - Give each clip its own view (wide, close-up, top-down).
+  - Add 2–3 short macro inserts (3–4 s clips; they don't count toward the
+    4–6) on the most tactile moments. One of them is the middle reveal
+    (unmould, peel, lift-off).
+  - The result has a design that visibly fills in over 2–3 steps.
+  - The reveal is in a new, better place, ending with a low glide over the
+    design.
 
 ## 5. Frames
 

@@ -32,7 +32,7 @@ Read these before writing anything:
   location per video. Use wider full-body framing for big builds.
 - `brand/realism-playbook.md`: **every** prompt follows its image recipe,
   video recipe, banned words and checklists.
-- `brand/growth-playbook.md`: the researched rules R1–R10 (opening, pace,
+- `brand/growth-playbook.md`: the researched rules R1–R15 (opening, pace,
   reason, ending, formats). Section 3 below applies them.
 - The idea's row in the shortlist, plus the reference videos listed there.
 - `ideas/log.md`: why earlier ideas were rejected, so you don't repeat those
@@ -212,6 +212,19 @@ gives 1–3 beats (use 2–3 short trims from a clip, never one long trim).
 - The story stays in order. The opening is step one of the build, already
   in motion.
 - Every beat has its own clear sound (see the AUDIO line in section 5).
+
+**The 028 pattern (growth rules R11–R15, required).** Before writing the
+beats, fill in this table in plan.md under "Concept". Every row needs an
+answer. If a row can't be answered, change the build, the design or the
+place until it can.
+
+| Rule | Answer in the plan |
+|---|---|
+| R11 Mystery open | The first 2 s action, and why a stranger can't guess the result |
+| R12 Views | Which of wide / macro / close-up / top-down each clip uses (at least 3 views, aim for 4, at least 2 macro inserts); 10–14 beats from 9–13 clips |
+| R13 Mid reveal | The "aha" at 40–60 % (unmould, lift-off, peel, cut-open, first light) and its macro insert |
+| R14 Design fills in | The pattern on the result and the 2–3 visible steps that complete it |
+| R15 New place + glide | Build place → reveal place; a low glide or push-in over the design, at most 3.5 s |
 
 ## 4. Frames: build them from the hero, never chain them
 

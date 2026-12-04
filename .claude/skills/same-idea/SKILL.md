@@ -114,6 +114,14 @@ Follow `/luna-plan` sections 4–7 (read
   excepted), a use or reaction beat near the end, and an ending of at most
   3.5 s. If the reference has a reason beat (a problem, a person or pet in
   need), keep it with our own characters.
+- **The 028 pattern** (R11–R15, our breakout): fill in the luna-plan
+  section 3 table. Where the reference lacks one of these, add it. If its
+  open gives the result away, open on a stranger first step. If it uses
+  one view, add macro inserts, a close-up and a top-down. If it has no
+  middle "aha", give the unmould, peel or lift-off its own insert. If the
+  result is plain, add a design that fills in step by step. If it builds
+  and reveals in the same place, move the reveal to a better place and end
+  with a low glide over the design.
 - **`post.md`:** our own title, description, tags, and Instagram and TikTok
   captions. Never their title.
   Titles, tags and hashtags follow `brand/keywords.md` (researched title

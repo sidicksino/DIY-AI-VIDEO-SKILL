@@ -137,6 +137,9 @@ score best.
 - **Ease:** how convincingly it can be generated
 - **Payoff:** how satisfying the ending is
 - **Luxury:** how wanted the result is
+- **028 pattern** (growth rules R11–R15): a strange first step, a middle
+  "aha" (unmould, peel, lift-off, cut-open), and a design that fills in
+  step by step. Score 5 when it has all three and 1 when it has none
 
 Rank by the total.
 

@@ -5,7 +5,7 @@ description: Score a finished Luna Upcycles video against the researched growth 
 
 # Luna Score
 
-Checks one finished video against `brand/growth-playbook.md` (rules R1–R10,
+Checks one finished video against `brand/growth-playbook.md` (rules R1–R15,
 from the 2026-11-15 research on 27 breakout videos). It reports a score and
 a fix list. It does not re-edit anything unless the user says so.
 
@@ -59,8 +59,22 @@ project's `plan.md`. Answer each with yes or no and one line of evidence:
    hands, morphing objects, text glitches)? Use
    `brand/realism-playbook.md`.
 
-Each "no" on 1–6 takes 5 points off the measured score. A "yes" on 7 is a
-blocker whatever the score.
+**The 028 pattern** (R11–R15, from our breakout):
+
+8. **Mystery open (R11).** Does the first 2 s hide what the result will
+   be?
+9. **Views (R12).** At least 3 camera views (wide, macro, close-up,
+   top-down) and at least 2 macro inserts?
+10. **Mid reveal (R13).** Is there an "aha" (unmould, peel, lift-off) at
+    40–60 % of the video?
+11. **Design fills in (R14).** Does a pattern on the piece visibly complete
+    over 2–3 steps?
+12. **New place + glide (R15).** Is the reveal in a different, better
+    place, ending with a glide over the design?
+
+Each "no" on 1–6 and 8–12 takes 5 points off the measured score. A "yes" on
+7 is a blocker whatever the score. Report the 028-pattern answers as their
+own line: "028 pattern: N/5".
 
 ## 4. Report
 

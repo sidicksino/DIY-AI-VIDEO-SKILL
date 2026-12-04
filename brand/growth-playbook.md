@@ -188,6 +188,46 @@ two-sentence story title. Hashtags go in the description, not the title.
 swiped away" and average percentage viewed in `ideas/log.md`. Make more of
 the opening type and format that wins.
 
+## The 028 pattern (R11–R15, every new video from 2026-12-05)
+
+028 leaf-imprint table was our first breakout: about 70K views on YouTube
+and 30K on Facebook, against 2K–7K for every earlier video. Compared second
+by second with the others (025 scored 87 on `/luna-score` but stayed small;
+028 scored 77), these five things were in 028 and missing in the rest. The
+score counts cuts and timings; these rules cover what it cannot see. One
+video is a strong clue, not proof: keep R10 and check that the next videos
+confirm it.
+
+**R11. Mystery open.** The first 2 s show an action whose result a stranger
+cannot guess (leaves laid face down in an empty lid; a jug being sawn in
+half). Avoid openings that give the answer away (sand poured into a tray
+already says "ocean table"). Pick the build so that its first step is
+strange as well as active.
+
+**R12. Four camera views.** Plan at least 3 views from this list, and aim
+for 4: wide on the workbench, macro inserts (at least 2, on the most
+tactile moments), close-up, and top-down. The picture should really change,
+not only get cut on one tripod view. Use 10–14 beats from 9–13 clips,
+inserts included.
+
+**R13. A reveal in the middle.** Around 40–60 % of the video there is a
+satisfying "aha" before the final reveal: a mould lifted off, a cast
+unmoulded, a peel, a cut-open, a first light. Give it its own macro insert.
+The finished piece still first appears in the last third (R1).
+
+**R14. Watch the design fill in.** The result carries a visible pattern or
+design (sunburst, waves, inlay, stripes, mosaic) that is completed in 2–3
+steps you can see, such as raw → base colour → colour 1 → colour 2. Each
+step visibly adds to the pattern, so viewers stay to see it finished.
+
+**R15. New place, the camera over the design.** The build happens in one
+place and the reveal in another, better one (pool terrace, luxury room).
+The ending is a low, smooth glide or push-in that fills the frame with the
+design, 3.5 s at most (R6).
+
+Same-idea remakes of a reference that has already proven itself stay the
+first choice for picking ideas, as 028 was one.
+
 ## Seen but not adopted
 
 - **On-screen text and cover cards:** some channels use them. The four
@@ -202,5 +242,5 @@ the opening type and format that wins.
 
 ## Check before posting
 
-Run `/luna-score projects/NNN-slug`. It measures the rules above on the
+Run `/luna-score projects/NNN-slug`. It measures the rules above (R1–R15) on the
 finished video and lists what to fix.
