@@ -1,0 +1,90 @@
+{
+  "output": "output/final.mp4",
+  "clip_db": 0,
+  "grain": 3,
+  "logo": "brand/logo.png",
+  "logo_y": 0.1,
+  "loop": 0.4,
+  "segments": [
+    {
+      "clip": "clips/C1.mp4",
+      "start": 0.5,
+      "end": 2.75,
+      "label": "OPEN: knife already slicing round the jug's shoulder ridge (action from frame 0)",
+      "speed": 1.5
+    },
+    {
+      "clip": "clips/In1-cut.mp4",
+      "start": 2.6,
+      "end": 3.6,
+      "label": "INSERT: macro blade, a curl of blue plastic peels up"
+    },
+    {
+      "clip": "clips/C2.mp4",
+      "start": 1.0,
+      "end": 2.8,
+      "label": "second cut halfway down the body"
+    },
+    {
+      "clip": "clips/C3.mp4",
+      "start": 1.0,
+      "end": 1.9,
+      "label": "lift the band off the bowl (cut before the 2.0 s flip)"
+    },
+    {
+      "clip": "clips/C3.mp4",
+      "start": 4.8,
+      "end": 5.6,
+      "label": "band set down: three pieces"
+    },
+    {
+      "clip": "clips/C4.mp4",
+      "start": 1.0,
+      "end": 2.4,
+      "label": "hot glue round the upturned neck"
+    },
+    {
+      "clip": "clips/C5.mp4",
+      "start": 1.1,
+      "end": 2.6,
+      "label": "bowl lands on the neck: blue pedestal"
+    },
+    {
+      "clip": "clips/C6.mp4",
+      "start": 0.5,
+      "end": 1.8,
+      "label": "spray matte black over the blue"
+    },
+    {
+      "clip": "clips/In2-spray.mp4",
+      "start": 0.0,
+      "end": 1.0,
+      "label": "INSERT: macro black mist over the ridges"
+    },
+    {
+      "clip": "clips/C6.mp4",
+      "start": 3.5,
+      "end": 4.5,
+      "label": "all matte black"
+    },
+    {
+      "clip": "clips/C7.mp4",
+      "start": 1.0,
+      "end": 2.6,
+      "label": "gold brushed on the rim (skip the 7.25 s gold pop)"
+    },
+    {
+      "clip": "clips/C8.mp4",
+      "start": 0.2,
+      "end": 2.2,
+      "label": "USE: Luna lowers the snake plant into it (bathroom)"
+    },
+    {
+      "clip": "clips/C9.mp4",
+      "start": 0.6,
+      "end": 7.6,
+      "label": "ending: smooth pull-back from the leaves to the planter beside the tub",
+      "speed": 2.0
+    }
+  ]
+}

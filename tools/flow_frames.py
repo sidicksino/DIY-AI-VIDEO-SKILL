@@ -55,6 +55,8 @@ def main():
         name, _, refs = item.partition(":")
         block = plan.split(f"### {name} —")[1]
         prompt = re.search(r"```\n(.*?)```", block, re.S).group(1).strip().replace("<lock sentence>", lock)
+        # Flow's editor rejects multi-line text (2026-12-02): send one line, without [SECTION] labels
+        prompt = re.sub(r"\[[A-Z +]+\]\s*", "", prompt).replace("\n", " ")
         cmd = ["flow-auto", "generate", "create", "flow-image-to-image", "--prompt", prompt]
         for r in filter(None, refs.split(",")):
             cmd += ["--image", str(ref(proj, r))]

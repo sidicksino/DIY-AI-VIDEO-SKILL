@@ -1,0 +1,53 @@
+{
+    "output": "output/final.mp4",
+    "format": "steps",
+    "clip_db": 0,
+    "grain": 3,
+    "logo": "brand/logo.png",
+    "logo_y": 0.1,
+    "loop": 0.4,
+    "segments": [
+        {
+            "clip": "clips/C1.mp4",
+            "start": 0.0,
+            "end": 6.8,
+            "speed": 1.5,
+            "label": "OPEN: Luna pours white beach sand and smooths curved shoreline (action from frame 0)"
+        },
+        {
+            "clip": "clips/C2.mp4",
+            "start": 0.0,
+            "end": 6.8,
+            "speed": 1.5,
+            "label": "arranging delicate conch shells and starfish along sand edge"
+        },
+        {
+            "clip": "clips/C3.mp4",
+            "start": 0.0,
+            "end": 6.5,
+            "speed": 1.5,
+            "label": "pouring gradient turquoise and deep sapphire epoxy resin"
+        },
+        {
+            "clip": "clips/C4.mp4",
+            "start": 0.0,
+            "end": 6.5,
+            "speed": 1.4,
+            "label": "heat gun blooms realistic cellular white sea foam waves"
+        },
+        {
+            "clip": "clips/C5.mp4",
+            "start": 0.0,
+            "end": 6.8,
+            "speed": 1.4,
+            "label": "pouring crystal-clear glossy topcoat and wiping wood rim clean"
+        },
+        {
+            "clip": "clips/C6.mp4",
+            "start": 0.0,
+            "end": 3.2,
+            "speed": 1.0,
+            "label": "pool terrace reveal, Luna with iced drinks by finished ocean wave table (cut before walking away)"
+        }
+    ]
+}
