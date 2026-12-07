@@ -1,0 +1,82 @@
+{
+  "output": "output/final.mp4",
+  "clip_db": 0,
+  "grain": 3,
+  "logo": "brand/logo.png",
+  "logo_y": 0.1,
+  "loop": 0.4,
+  "segments": [
+    {
+      "clip": "clips/C1.mp4",
+      "start": 2.0,
+      "end": 3.8,
+      "label": "OPEN: from above, both hands laying bottles round the pipe (bulk ring pops in at 1.0-2.0, cut)"
+    },
+    {
+      "clip": "clips/In1-clink.mp4",
+      "start": 0.3,
+      "end": 1.2,
+      "label": "INSERT: cobalt bottle slides up to the pipe (after 3 s the bottle rotates oddly)"
+    },
+    {
+      "clip": "clips/C2.mp4",
+      "start": 3.6,
+      "end": 5.6,
+      "label": "pour fills the tube, bottles vanishing under charcoal (early stream lands on the pipe; 6.5 s+ bucket flips)"
+    },
+    {
+      "clip": "clips/C3.mp4",
+      "start": 2.0,
+      "end": 3.5,
+      "label": "trowel smooths the top round the pipe"
+    },
+    {
+      "clip": "clips/C4.mp4",
+      "start": 4.0,
+      "end": 5.6,
+      "label": "knife draws the slit down the cardboard (before 4 s she only fiddles at the top)"
+    },
+    {
+      "clip": "clips/C5.mp4",
+      "start": 2.2,
+      "end": 4.2,
+      "label": "MID REVEAL: cardboard pulled away, dimpled cylinder appears (after 4.2 s she turns her back, flaps float)"
+    },
+    {
+      "clip": "clips/In2-peel.mp4",
+      "start": 2.0,
+      "end": 3.0,
+      "label": "INSERT: cardboard tearing off a round dimple"
+    },
+    {
+      "clip": "clips/C6.mp4",
+      "start": 3.2,
+      "end": 4.8,
+      "label": "white pipe drawn up out of the top"
+    },
+    {
+      "clip": "clips/C7.mp4",
+      "start": 2.75,
+      "end": 4.5,
+      "label": "close-up: sponge sweeps, cobalt and amber rows appear (7.25 s+ second sponge pops in)"
+    },
+    {
+      "clip": "clips/In3-wipe.mp4",
+      "start": 5.6,
+      "end": 6.6,
+      "label": "INSERT: sponge lifts off a shining wet cobalt disc"
+    },
+    {
+      "clip": "clips/C8.mp4",
+      "start": 1.4,
+      "end": 3.6,
+      "label": "REVEAL: rooftop dusk, switch pressed, lantern lights up at 2.3 s"
+    },
+    {
+      "clip": "clips/C9.mp4",
+      "start": 0.8,
+      "end": 4.2,
+      "label": "ending/use: glide in on the glowing lantern while Luna lifts her wine"
+    }
+  ]
+}
