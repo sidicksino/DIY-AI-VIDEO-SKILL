@@ -1,0 +1,64 @@
+{
+  "output": "output/final.mp4",
+  "clip_db": 0,
+  "grain": 3,
+  "logo": "brand/logo.png",
+  "logo_y": 0.1,
+  "loop": 0.4,
+  "segments": [
+    {
+      "clip": "clips/In1-foam.mp4",
+      "start": 1.0,
+      "end": 2.0,
+      "label": "OPEN: macro, foam rope already swelling round the oval edge"
+    },
+    {
+      "clip": "clips/C1.mp4",
+      "start": 0.5,
+      "end": 2.0,
+      "label": "wide: Luna runs the foam ring round the mirror"
+    },
+    {
+      "clip": "clips/C2.mp4",
+      "start": 1.2,
+      "end": 2.7,
+      "label": "carving the rock facets (cut before 5.2 s jump)"
+    },
+    {
+      "clip": "clips/In2-carve.mp4",
+      "start": 2.6,
+      "end": 4.6,
+      "label": "INSERT: blade slicing a slab off (cut before 5.0 s jump)"
+    },
+    {
+      "clip": "clips/C3.mp4",
+      "start": 0.8,
+      "end": 2.2,
+      "label": "primed grey"
+    },
+    {
+      "clip": "clips/C4.mp4",
+      "start": 0.8,
+      "end": 2.4,
+      "label": "MID REVEAL: grey turns to sandstone"
+    },
+    {
+      "clip": "clips/C5.mp4",
+      "start": 1.2,
+      "end": 2.6,
+      "label": "gold veins dry-brushed"
+    },
+    {
+      "clip": "clips/C6.mp4",
+      "start": 0.8,
+      "end": 2.5,
+      "label": "LIGHTS ON: warm glow round the mirror (switch at 1.08 s)"
+    },
+    {
+      "clip": "clips/C7.mp4",
+      "start": 0.3,
+      "end": 3.3,
+      "label": "ENDING: forward glide to the glowing mirror"
+    }
+  ]
+}

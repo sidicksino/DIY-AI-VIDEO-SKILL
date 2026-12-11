@@ -12,6 +12,7 @@ Jobs are submitted together (the extension paces them), the script waits for the
 copies each download to frames/raw/<NAME>.jpg and frames/<NAME>.png, untouched.
 """
 import glob
+import os
 import re
 import subprocess
 import sys
@@ -71,7 +72,7 @@ def main():
         time.sleep(15)
     dl = Path.home() / "Downloads" / tag
     for i, name in jobs:
-        found = sorted(glob.glob(str(dl / f"{i} - *")))
+        found = sorted(glob.glob(str(dl / f"{i} - *")), key=os.path.getmtime, reverse=True)
         if not found:
             print("MISSING", name)
             continue

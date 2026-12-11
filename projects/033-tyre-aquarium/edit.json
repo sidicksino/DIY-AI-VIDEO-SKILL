@@ -1,0 +1,64 @@
+{
+  "output": "output/final.mp4",
+  "clip_db": 0,
+  "grain": 3,
+  "logo": "brand/logo.png",
+  "logo_y": 0.1,
+  "loop": 0.4,
+  "segments": [
+    {
+      "clip": "clips/C1.mp4",
+      "start": 1.0,
+      "end": 2.8,
+      "label": "OPEN: hole saw already spinning in the tread"
+    },
+    {
+      "clip": "clips/In1-drill.mp4",
+      "start": 0.5,
+      "end": 1.4,
+      "label": "INSERT: saw teeth in the rubber"
+    },
+    {
+      "clip": "clips/C2.mp4",
+      "start": 2.0,
+      "end": 3.6,
+      "label": "silicone bead round the opening"
+    },
+    {
+      "clip": "clips/C3.mp4",
+      "start": 2.0,
+      "end": 3.8,
+      "label": "glass pressed in"
+    },
+    {
+      "clip": "clips/C4.mp4",
+      "start": 2.0,
+      "end": 4.0,
+      "label": "MID REVEAL: see-through tyre in the brass cradle"
+    },
+    {
+      "clip": "clips/C5.mp4",
+      "start": 2.0,
+      "end": 4.0,
+      "label": "hose fills it"
+    },
+    {
+      "clip": "clips/In2-water.mp4",
+      "start": 0.5,
+      "end": 1.5,
+      "label": "INSERT: water rising behind the glass"
+    },
+    {
+      "clip": "clips/C6.mp4",
+      "start": 1.0,
+      "end": 3.2,
+      "label": "USE: feeding the tetras"
+    },
+    {
+      "clip": "clips/C7.mp4",
+      "start": 0.3,
+      "end": 3.7,
+      "label": "ENDING: slow arc round the tank"
+    }
+  ]
+}

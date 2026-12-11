@@ -1,0 +1,70 @@
+{
+  "output": "output/final.mp4",
+  "clip_db": 0,
+  "grain": 3,
+  "logo": "brand/logo.png",
+  "logo_y": 0.1,
+  "loop": 0.4,
+  "segments": [
+    {
+      "clip": "clips/C1.mp4",
+      "start": 1.0,
+      "end": 2.8,
+      "label": "OPEN: gold mist already spraying round the iron"
+    },
+    {
+      "clip": "clips/In1-spray.mp4",
+      "start": 0.5,
+      "end": 1.4,
+      "label": "INSERT: gold mist round the point"
+    },
+    {
+      "clip": "clips/C2.mp4",
+      "start": 2.0,
+      "end": 3.6,
+      "label": "iron lifted: pale silhouette"
+    },
+    {
+      "clip": "clips/C3.mp4",
+      "start": 2.0,
+      "end": 4.0,
+      "label": "jigsaw follows the outline"
+    },
+    {
+      "clip": "clips/In2-saw.mp4",
+      "start": 0.5,
+      "end": 1.4,
+      "label": "INSERT: blade on the line"
+    },
+    {
+      "clip": "clips/C4.mp4",
+      "start": 2.0,
+      "end": 3.8,
+      "label": "second curved rail nailed on"
+    },
+    {
+      "clip": "clips/C5.mp4",
+      "start": 2.0,
+      "end": 4.2,
+      "label": "MID REVEAL: blowtorch burns stripes"
+    },
+    {
+      "clip": "clips/In3-burn.mp4",
+      "start": 0.5,
+      "end": 1.5,
+      "label": "INSERT: flame over the grain"
+    },
+    {
+      "clip": "clips/C6.mp4",
+      "start": 1.0,
+      "end": 3.4,
+      "label": "USE: iron in, cord wrapped"
+    },
+    {
+      "clip": "clips/C7.mp4",
+      "start": 0.3,
+      "end": 3.7,
+      "label": "ENDING: forward glide to the holder"
+    }
+  ]
+}

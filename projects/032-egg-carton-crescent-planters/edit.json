@@ -1,0 +1,82 @@
+{
+  "output": "output/final.mp4",
+  "clip_db": 0,
+  "grain": 3,
+  "logo": "brand/logo.png",
+  "logo_y": 0.1,
+  "loop": 0.4,
+  "segments": [
+    {
+      "clip": "clips/In1-pour.mp4",
+      "start": 0.3,
+      "end": 1.3,
+      "label": "OPEN: macro, concrete already pouring into the egg cups"
+    },
+    {
+      "clip": "clips/C1.mp4",
+      "start": 1.0,
+      "end": 2.6,
+      "label": "wide: Luna pouring into the egg-tray mould"
+    },
+    {
+      "clip": "clips/C2.mp4",
+      "start": 0.3,
+      "end": 2.0,
+      "label": "bowl pressed into the wet top"
+    },
+    {
+      "clip": "clips/C3.mp4",
+      "start": 0.2,
+      "end": 1.9,
+      "label": "pebbles scattered round the bowls (top-down; cut before 2.1 s jump)"
+    },
+    {
+      "clip": "clips/C4.mp4",
+      "start": 2.2,
+      "end": 3.4,
+      "label": "egg trays start tearing off (cut before 3.5 s jump)"
+    },
+    {
+      "clip": "clips/In2-peel.mp4",
+      "start": 2.5,
+      "end": 3.8,
+      "label": "INSERT: tray leaving the bumps"
+    },
+    {
+      "clip": "clips/C4.mp4",
+      "start": 4.6,
+      "end": 5.4,
+      "label": "MID REVEAL: round concrete bumps all along the side"
+    },
+    {
+      "clip": "clips/C5.mp4",
+      "start": 0.3,
+      "end": 2.2,
+      "label": "emerald paint over the bumps (cut before the glove change at 2.7 s)"
+    },
+    {
+      "clip": "clips/In3-paint.mp4",
+      "start": 0.5,
+      "end": 1.4,
+      "label": "INSERT: brush filling a row"
+    },
+    {
+      "clip": "clips/C5.mp4",
+      "start": 5.3,
+      "end": 6.1,
+      "label": "whole side emerald"
+    },
+    {
+      "clip": "clips/C6.mp4",
+      "start": 0.8,
+      "end": 2.4,
+      "label": "USE: last pot planted by the pool"
+    },
+    {
+      "clip": "clips/C7.mp4",
+      "start": 0.4,
+      "end": 3.4,
+      "label": "ENDING: rising pull-back over the S"
+    }
+  ]
+}

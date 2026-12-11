@@ -101,7 +101,7 @@ sparkles."*
 
 **At generation (this is where most quality is won or lost):**
 - **Anchors** (H-hero, B-hero, Pn-H, Pn-B): **Nano Banana Pro**, downloaded at the **largest size offered (2K)**. Stage edits can stay on Nano Banana 2.
-- **Video: set 1080p BEFORE generating.** Flow defaults to 720p (the composer pill reads "Video · 720p · 8s"). Click it and choose **1080p**, or **4K** if your plan offers it. Download at the same size. Upscaling a 720p file later can't add real detail.
+- **Video resolution depends on the Flow plan (checked 2026-12-10).** On the **free plan every clip downloads at 720p** and every image at 1K (768×1376), whatever the composer says. That is why 030's clips all arrived at 720p. **1080p clips and 2K images need Google AI Pro**: then switch on "Download videos in 1080p" and "Download images in 2K" in the Flow Connector's Setup tab, with the Flow window maximised (a narrow window falls back to 720p/1K). On free, `assemble.py` upscales 720p with Lanczos and a light sharpen. A real AI upscale (for example Real-ESRGAN) is the only free way to add detail.
 - **Veo 3.1 Quality** for the reveal/ending clip and any close-up of the finished piece; **Veo 3.1 Fast** for build steps.
 - **Camera language:** 2–3 macro insert close-ups per project (focus pull, shallow depth of field) and a **moving ending** (glide, pull-back, orbit), never a locked last shot (luna-plan §2d).
 - **Framing for detail:** AI video loses fine detail in wide shots. Keep the subject large: medium shots for build steps, close-ups for the material moments (pours, textures, glow), at most one wide establishing shot.
@@ -115,3 +115,12 @@ sparkles."*
 - Grain at most 2–3: YouTube's encoder turns heavy noise into blocks.
 
 **Upload:** 1080×1920 H.264 MP4 straight from `output/`. Never upload a re-downloaded or screen-recorded copy.
+
+## 7. Luna looks the same in every frame (2026-12-10)
+
+Luna drifts when a frame is made from the previous frame only: each edit copies the last face a little wrong, so after 6–8 edits she is a different woman. Every plan from 032 on follows these rules:
+- **Every frame that shows Luna's face or body attaches `brand/luna-sheet.png`** (`luna` in the Refs line, e.g. `S2-start:S1-end,luna`), edits included, not only the anchors. Close-up hands-only frames and macros don't need it.
+- **Every such prompt ends with the identity line:** "Luna's face, freckles, curly ponytail, skin tone and outfit match the attached character sheet exactly."
+- **Nano Banana Pro for every frame where her face is large** (heroes, anchors, any medium shot facing the camera). Nano Banana 2 only for hands, close-ups and object-only edits.
+- **The logic check compares her face** (a zoom crop) with the sheet on every frame before the user sees the set. A frame whose face has drifted is remade from the sheet, not edited again.
+- **In clips**, Veo keeps the face from the start frame for about 6 s and then drifts (and looks at the camera), so trims stay inside the first 6 s.

@@ -6,17 +6,16 @@
   "logo_y": 0.1,
   "loop": 0.4,
   "segments": [
-    {"clip": "clips/C1.mp4", "start": 0.3, "end": 2.0, "label": "OPEN: grinder already cutting the rusty drum, sparks (action from frame 0)"},
-    {"clip": "clips/In1-sparks.mp4", "start": 0.4, "end": 1.5, "label": "INSERT: disc in the steel, fan of sparks"},
+    {"clip": "clips/C1.mp4", "start": 5.25, "end": 6.65, "label": "OPEN: grinder already cutting the rusty drum with sparks, lifts clear (action from frame 0)"},
+    {"clip": "clips/In1-sparks.mp4", "start": 0.3, "end": 1.4, "label": "INSERT: disc in the steel, fan of sparks"},
     {"clip": "clips/C2.mp4", "start": 2.5, "end": 4.5, "label": "panel lifts out: chair shape"},
     {"clip": "clips/C3.mp4", "start": 3.3, "end": 5.3, "label": "close-up: teak slats screwed in one by one"},
     {"clip": "clips/C4.mp4", "start": 0.4, "end": 1.8, "label": "rust disappears under forest-green roller"},
     {"clip": "clips/In2-roller.mp4", "start": 0.5, "end": 2.0, "label": "INSERT: one roller stroke, rust to green"},
     {"clip": "clips/C5.mp4", "start": 4.8, "end": 6.6, "label": "top-down: teak legs screwed onto the base"},
-    {"clip": "clips/C6.mp4", "start": 0.5, "end": 2.1, "label": "cream cushion drops into the teak-lined chair"},
-    {"clip": "clips/C6.mp4", "start": 3.5, "end": 5.2, "label": "rust-orange and olive pillows placed against back"},
+    {"clip": "clips/C6.mp4", "start": 0.4, "end": 2.2, "label": "cream cushion drops into the teak-lined chair"},
     {"clip": "clips/C7.mp4", "start": 2.2, "end": 4.2, "label": "teak ring lowered onto the fire-pit drum"},
     {"clip": "clips/C8.mp4", "start": 0.3, "end": 2.3, "label": "REVEAL: villa lawn at dusk, lighter click, flames rise"},
-    {"clip": "clips/C9.mp4", "start": 2.0, "end": 5.3, "label": "ending/use: forward glide to the fire, Luna sips from her mug"}
+    {"clip": "clips/C9.mp4", "start": 2.2, "end": 4.7, "label": "ending/use: forward glide to the fire, Luna sips from her mug"}
   ]
 }
